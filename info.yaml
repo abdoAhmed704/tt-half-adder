@@ -1,22 +1,20 @@
+
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id: "482394663933882369" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "Half Adder" # Project title
-  author: "Abdelrahman Ahmed sayed" # Your name
-  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Half Adder" # One line description of what your project does
-  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
+  wokwi_id: "482393386893764609"
+  title: "Half Adder"
+  author: "Abdelrahman Ahmed sayed"
+  discord: ""
+  description: "A 1-bit half adder that adds two binary inputs and generates sum and carry outputs using XOR and AND gates."
+  language: "Wokwi"
+  clock_hz: 0
+  tiles: "1x1"
 
-  # How many tiles your design occupies? A single tile is about 340x160 uM.
-  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
-
-# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
-# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+# Project pinout
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "A"
+  ui[1]: "B"
   ui[2]: ""
   ui[3]: ""
   ui[4]: ""
@@ -25,8 +23,8 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
+  uo[0]: "SUM"
+  uo[1]: "CARRY"
   uo[2]: ""
   uo[3]: ""
   uo[4]: ""
